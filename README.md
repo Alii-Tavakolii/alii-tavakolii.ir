@@ -1,30 +1,11 @@
-# Ali Tavakoli - Academic Portfolio
+# Ali Tavakoli
 
-Static academic portfolio for [alii-tavakolii.ir](https://alii-tavakolii.ir/).
+Academic homepage at [alii-tavakolii.ir](https://alii-tavakolii.ir/). A lightweight, single-page profile with research, education, teaching, and contact links.
 
-## Structure
+- `index.html`, `style.css`: homepage and styles
+- `note-lemma-4-2-gap.html`: research note (stable URL)
+- `resume.pdf`: public academic CV
+- `undergrad-project.pdf`: BSc project report
+- Previous section pages redirect to the relevant homepage anchors.
 
-- `index.html` - biography and profile overview
-- `education.html` - education and coursework
-- `research.html` - research interests and experience
-- `projects.html` - selected projects
-- `honors.html` - honors, teaching, and activities
-- `resume.pdf` - downloadable academic resume
-- `style.css` and `fonts/` - shared styling and self-hosted fonts
-- `robots.txt` and `sitemap.xml` - search-engine crawling and indexing hints
-
-## Local preview
-
-Run any static HTTP server from the repository root, for example:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000/`.
-
-## Deployment
-
-The website is deployed to GitHub Pages by `.github/workflows/static.yml` whenever changes are pushed to the `main` branch.
-
-The custom domain is `alii-tavakolii.ir` and is also recorded in the `CNAME` file.
+Preview locally with `python -m http.server 8000`. The existing deployment configuration and custom domain are unchanged.

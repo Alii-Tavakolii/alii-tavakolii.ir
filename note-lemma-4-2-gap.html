@@ -3,21 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://alii-tavakolii.ir/note-lemma-4-2-gap.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <title>A gap in Lemma 4.2, and a fix — Cook, Kim &amp; Masařík (2025)</title>
 <meta name="description" content="A short note on a congestion-bounding gap in Lemma 4.2 of 'A tight meta-theorem for LOCAL certification of MSO2 properties within bounded treewidth graphs', and a repair of the proof that the authors have accepted.">
 
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap');
-
+  @font-face { font-family: "Source Serif 4"; font-weight: 600; font-display: swap; src: url("fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); }
+  @font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-display: swap; src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "IBM Plex Sans"; font-weight: 600; font-display: swap; src: url("fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); }
   :root{
-    --paper:      #f1efe8;
-    --paper-edge:  #e7e3d8;
-    --ink:        #201f1c;
-    --ink-soft:   #55534c;
-    --ink-faint:  #86837a;
-    --mark:       #7a2e2e;
-    --mark-soft:  #f4e6e2;
-    --rule:       #d8d3c4;
+    --paper:      #fcfbf8;
+    --paper-edge:  #f4f3ed;
+    --ink:        #242923;
+    --ink-soft:   #59615a;
+    --ink-faint:  #626b64;
+    --mark:       #265746;
+    --mark-soft:  #edf2eb;
+    --rule:       #dedfd6;
     --measure:    38rem;
   }
 
@@ -29,7 +32,7 @@
     margin:0;
     background:var(--paper);
     color:var(--ink);
-    font-family:"Newsreader", Georgia, "Times New Roman", serif;
+    font-family:Georgia, "Times New Roman", serif;
     font-size:19px;
     line-height:1.62;
     -webkit-font-smoothing:antialiased;
@@ -46,6 +49,9 @@
     padding:0 2.5rem 6rem;
   }
 
+  .home-link { font: 400 .9rem/1.4 "IBM Plex Sans", system-ui, sans-serif; margin-bottom: 1.4rem; }
+  h1, h2 { font-family: "Source Serif 4", Georgia, serif; }
+  a:focus-visible { outline: 2px solid var(--mark); outline-offset: 3px; }
   /* ---------- running head ---------- */
   header.mast{
     max-width:var(--measure);
@@ -53,7 +59,7 @@
     padding-top:3.2rem;
   }
   .kicker{
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-size:.72rem;
     font-weight:600;
     letter-spacing:.09em;
@@ -75,7 +81,7 @@
   }
 
   .paper-ref{
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-size:.95rem;
     color:var(--ink-soft);
     line-height:1.55;
@@ -84,7 +90,7 @@
   .paper-ref .t{ font-style:italic; color:var(--ink); }
 
   .meta-row{
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-size:.82rem;
     color:var(--ink-faint);
     margin-top:1.4rem;
@@ -114,7 +120,7 @@
   var, i.v{ font-style:italic; }
 
   code, .sym{
-    font-family:"IBM Plex Mono", ui-monospace, monospace;
+    font-family:ui-monospace, monospace;
     font-size:.85em;
   }
 
@@ -131,7 +137,7 @@
   .excerpt cite{
     display:block;
     margin-top:.5rem;
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-style:normal;
     font-size:.78rem;
     letter-spacing:.02em;
@@ -139,7 +145,7 @@
   }
 
   .flaw-tag{
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-size:.72rem;
     font-weight:600;
     letter-spacing:.06em;
@@ -168,7 +174,7 @@
     position:absolute;
     left:0;
     top:.12em;
-    font-family:"IBM Plex Mono", monospace;
+    font-family:ui-monospace, monospace;
     font-size:.72rem;
     color:var(--mark);
     border:1px solid var(--mark);
@@ -181,7 +187,7 @@
   }
 
   .callout{
-    background:#e9e6dc;
+    background:#f0f2ec;
     border:1px solid var(--rule);
     border-radius:4px;
     padding:1.1rem 1.3rem;
@@ -191,7 +197,7 @@
   }
   .callout p:last-child{ margin-bottom:0; }
   .callout .h{
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-weight:600;
     font-size:.72rem;
     letter-spacing:.06em;
@@ -207,7 +213,7 @@
     margin:2rem 0;
   }
   .example .h{
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-weight:600;
     font-size:.75rem;
     letter-spacing:.06em;
@@ -246,7 +252,7 @@
     margin:3.5rem auto 0;
     padding-top:1.6rem;
     border-top:1px solid var(--rule);
-    font-family:"Inter", system-ui, sans-serif;
+    font-family:"IBM Plex Sans", system-ui, sans-serif;
     font-size:.8rem;
     color:var(--ink-faint);
     line-height:1.7;
@@ -269,7 +275,12 @@
     .kicker{ flex-direction:column; gap:.25rem; }
   }
 
+  @media (prefers-color-scheme: dark) {
+    :root{ --paper:#1d211e; --paper-edge:#252b26; --ink:#ecece4; --ink-soft:#b6bfb4; --ink-faint:#b6bfb4; --rule:#3a433b; --mark:#a7d2b9; --mark-soft:#2b3c32; }
+    .callout{ background:#252b26; }
+  }
   @media print{
+    :root{ --paper:#fff; --ink:#111; --ink-soft:#333; --ink-faint:#555; --rule:#ccc; --mark:#111; --mark-soft:#eee; }
     body{ background:#fff; }
     a{ color:#000; }
   }
@@ -279,6 +290,7 @@
 <div class="sheet">
 
   <header class="mast">
+    <p class="home-link"><a href="/">← Ali Tavakoli</a></p>
     <div class="kicker">
       <span>Notes &amp; corrections</span>
       <span>Local certification / distributed computing</span>
